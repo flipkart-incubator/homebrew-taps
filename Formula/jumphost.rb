@@ -2,7 +2,7 @@
 #                https://rubydoc.brew.sh/Formula
 ### https://medium.com/ballerina-techblog/how-to-create-your-own-homebrew-package-or-formula-8dfbf8e001d3
 
-require_relative "./curl_ipv4_download_strategy"
+require_relative "../curl_ipv4_download_strategy"
 class Jumphost < Formula
   desc "Jumphost tool for Flipkart"
   url "https://storage.googleapis.com/brew-jumphost/jumphost-install-v3.4.tar.gz", :using => CurlIPv4DownloadStrategy
